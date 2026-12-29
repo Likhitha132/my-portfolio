@@ -1,58 +1,97 @@
 .contact {
-    padding: 100px 10%;
-    background-color: var(--sage);
-    color: #202219;
+    padding: 110px 8% 100px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
-}
 
-.contact-label {
-    font-size: 13px;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
+    background:
+        radial-gradient(
+            ellipse at bottom,
+            rgba(139, 92, 246, 0.13),
+            transparent 65%
+        );
 }
 
 .contact h2 {
-    font-size: 52px;
-    margin: 10px 0;
+    font-size: clamp(45px, 6vw, 75px);
+    letter-spacing: -2px;
+    margin: 12px 0;
+}
+
+.contact h2 span {
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
 }
 
 .contact-description {
-    font-size: 18px;
-    line-height: 1.6;
     max-width: 550px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--text-secondary);
 }
 
 .contact-links {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 30px;
     margin-top: 30px;
 }
 
 .contact-links a {
-    background-color: var(--ivory);
-    color: var(--text-dark);
-    padding: 16px 28px;
-    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--text-secondary);
     text-decoration: none;
-    font-weight: 500;
+    font-size: 13px;
+}
+
+.contact-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    color: var(--blue);
+}
+
+.contact-links a:hover .contact-icon {
+    border-color: var(--purple);
+    color: var(--lavender);
 }
 
 .contact-links a:hover {
-    background-color: var(--blush);
+    color: var(--text-primary);
 }
 
 @media (max-width: 768px) {
     .contact {
-        padding: 70px 5%;
+        padding: 80px 5%;
     }
 
-    .contact h2 {
-        font-size: 36px;
+    .contact-links {
+        gap: 20px;
+    }
+
+    .contact-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .contact-description {
+        font-size: 15px;
     }
 }

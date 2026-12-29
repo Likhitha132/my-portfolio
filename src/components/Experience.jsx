@@ -58,11 +58,12 @@ const experienceData = [
 function Experience() {
     return (
         <section className = "experience" id = "experience">
-            <h2> Experience. </h2>
+            <p className = "section-label"> 02 / Experience</p>
+            <h2> Where I've worked. </h2>
 
             <p className = "experience-intro">
-                My professional journey and the experiences that have
-                shaped my technical and problem-solving skills.
+                Turning knowledge into real-world experience and 
+                expeirence into real-world knowledge.
             </p>
 
             <div className = "experience-timeline">

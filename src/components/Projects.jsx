@@ -4,7 +4,7 @@ import ProjectCard from "./ProjectCard";
 
 const projectData = [
     {
-        id: 4,
+        id: 1,
         title: "Genrify",
         description: "Collaborated on a full-stack music genre classification prototype that explores the relationship between audio characteristics and musical genres. Integrated an interactive React frontend with a Python-based prediction API, allowing users to adjust audio features and visualize their characteristics through a radar chart.",
         tags: "Big Data Big Impact · Full-Stack Development",

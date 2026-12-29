@@ -5,7 +5,9 @@ const techStack = [
     "JavaScript",
     "HTML / JSX",
     "CSS",
-    "Vite"
+    "Node.js",
+    "Vite",
+    "Vercel"
 ];
 
 function Footer() {

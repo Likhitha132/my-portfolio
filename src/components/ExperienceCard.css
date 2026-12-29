@@ -1,23 +1,25 @@
 .experience-card {
-    background-color: white;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 16px;
-    padding: 35px;
+    padding: 32px;
     min-width: 0;
 }
 
 .experience-header {
     display: flex;
-    flex-direction: row;
     align-items: center;
     gap: 24px;
     margin-bottom: 24px;
 }
 
 .company-logo {
-    width: 85px;
-    height: 85px;
-    background-color: var(--blush);
+    width: 75px;
+    height: 75px;
+    background-color: var(--surface-secondary);
+    border: 1px solid var(--border);
     border-radius: 12px;
+
     display: flex;
     justify-content: center;
     align-items: center;
@@ -25,15 +27,16 @@
 }
 
 .company-logo img {
-    width: 75%;
-    height: 75%;
+    width: 80%;
+    height: 80%;
     object-fit: contain;
 }
 
 .company-logo span {
-    font-size: 32px;
+    font-family: var(--font-heading);
+    font-size: 30px;
     font-weight: bold;
-    color: var(--text-dark);
+    color: var(--blue);
 }
 
 .experience-info {
@@ -42,24 +45,25 @@
 }
 
 .experience-info h3 {
-    font-size: 28px;
+    font-size: 26px;
     margin: 0 0 8px;
 }
 
 .experience-role {
-    font-size: 18px;
-    font-weight: 500;
+    color: var(--blue);
+    font-size: 17px;
     margin: 8px 0;
 }
 
 .experience-details {
     display: flex;
-    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     gap: 15px;
-    font-size: 14px;
-    color: #626454;
+
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-secondary);
 }
 
 .experience-details p {
@@ -67,32 +71,35 @@
 }
 
 .experience-description {
-    font-size: 16px;
-    line-height: 1.7;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text-secondary);
 }
 
 .experience-highlights {
     display: flex;
     flex-direction: column;
-    gap: 15px;
-    margin: 25px 0;
+    gap: 14px;
+    margin: 24px 0;
 }
 
 .experience-highlight {
-    background-color: var(--ivory);
-    border-left: 4px solid var(--sage); /*creates thicker border edge*/
-    border-radius: 8px;
-    padding: 20px;
+    background-color: var(--surface-secondary);
+    border-left: 3px solid var(--purple);
+    border-radius: 6px;
+    padding: 18px;
 }
 
 .experience-highlight h4 {
     font-size: 17px;
+    color: var(--lavender);
     margin: 0 0 10px;
 }
 
 .experience-highlight p {
-    font-size: 15px;
-    line-height: 1.6;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-secondary);
     margin: 0;
 }
 
@@ -100,20 +107,33 @@
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 25px;
+    margin-top: 24px;
 }
 
 .experience-skill {
-    background-color: var(--blush);
-    color: var(--text-dark);
-    border-radius: 20px;
-    padding: 7px 12px;
-    font-size: 13px;
+    background-color: rgba(147, 181, 255, 0.08);
+    border: 1px solid var(--border);
+    color: var(--blue);
+    border-radius: 6px;
+    padding: 6px 11px;
+    font-size: 12px;
+}
+
+.company-link {
+    display: inline-block;
+    margin-top: 24px;
+    color: var(--lavender);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.company-link:hover {
+    text-decoration: underline;
 }
 
 @media (max-width: 768px) {
     .experience-card {
-        padding: 24px;
+        padding: 22px;
     }
 
     .experience-header {
@@ -127,18 +147,18 @@
     }
 
     .experience-info h3 {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     .experience-details {
         flex-direction: column;
         align-items: flex-start;
-        gap: 8px;
+        gap: 6px;
     }
 
     .company-logo {
-        width: 65px;
-        height: 65px;
+        width: 60px;
+        height: 60px;
     }
 
     .experience-highlight {

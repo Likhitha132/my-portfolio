@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Menu, X } from "lucide-react";
 import "./Navbar.css";
 
 function Navbar() {
@@ -16,7 +17,7 @@ function Navbar() {
     return (
         <nav className = "navbar">
             <a className = "logo" href = "#home" onClick = {closeMenu}>
-                LM.
+                LM
             </a>
 
             <button
@@ -26,7 +27,8 @@ function Navbar() {
                 aria-expanded = {menuOpen}
                 aria-controls = "nav-links"
             >
-                {menuOpen ? "✕" : "☰"}
+                {/*{menuOpen ? "✕" : "☰"}*/}
+                {menuOpen ? <X size = {26}/> : <Menu size = {26}/>}
             </button>
 
             <div
@@ -40,7 +42,7 @@ function Navbar() {
                 <a href = "#skills" onClick = {closeMenu}> Skills </a>
                 <a href = "#education" onClick = {closeMenu}> Education </a>
                 <a href = "#Research" onClick = {closeMenu}> Research </a>
-                <a href = "#contact" onClick = {closeMenu}> Contact </a>
+                <a className = "nav-contact" href = "#contact" onClick = {closeMenu}> Contact </a>
             </div>
         </nav>
     );

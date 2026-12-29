@@ -1,9 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 :root {
-    --sage: #999B84;
-    --ivory: #F4EEED;
-    --blush: #EFD9D1;
-    --rose: #DDB7AB;
-    --text-dark: #3D4035;
+    /* Color Palette */
+    --background: #0B0E17;
+    --surface: #121827;
+    --surface-secondary: #171E30;
+
+    --blue: #93B5FF;
+    --purple: #A78BFA;
+    --lavender: #C4A5FF;
+
+    --text-primary: #F1F5FF;
+    --text-secondary: #A0A9BF;
+
+    --border: #293249;
+
+    --gradient: linear-gradient(120deg, var(--blue), var(--purple));
+
+    /* Typography */
+    --font-heading: "Space Grotesk", sans-serif;
+    --font-body: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    /* Temporary compatibility with older components */
+    --ivory: var(--background);
+    --blush: var(--surface);
+    --sage: var(--blue);
+    --rose: var(--purple);
+    --text-dark: var(--text-primary);
+
+    color-scheme: dark;
 }
 
 * {
@@ -12,12 +38,65 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: var(--ivory);
-    color: var(--text-dark);
+    font-family: var(--font-body);
+    background-color: var(--background);
+    color: var(--text-primary);
+    line-height: 1.6;
 }
 
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    letter-spacing: -1.5px;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: var(--blue);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 5px;
+}
+
+img {
+    max-width: 100%;
+}
+
+::selection {
+    background-color: var(--purple);
+    color: var(--background);
+}
+
+.section-label {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--purple);
+    text-transform: uppercase;
+    margin: 0 0 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
