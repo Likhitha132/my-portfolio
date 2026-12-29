@@ -1,16 +1,37 @@
-# React + Vite
+# Personal Portfolio | Likhitha Musunuru
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal portfolio website showcasing my projects, technical skills, professional experience, research, and academic journey as a Computer Science student at the Georgia Institute of Technology.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am passionate about software engineering, artificial intelligence, and the intersection of technology and business. I built this portfolio to showcase my work while expanding my knowledge of frontend development and UI/UX design.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Modern dark-themed interface with blue and purple accents
+- Responsive design across desktop, tablet, and mobile devices
+- Interactive project carousel
+- Categorized technical skills and certifications
+- Professional experience and research sections
+- Education and relevant coursework
+- Smooth animations and transitions
+- Contact and professional networking links
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React.js** - Component-based frontend development
+- **Vite** - Development environment and build tool
+- **JavaScript** - Functionality and interactivity
+- **HTML5** - Website structure
+- **CSS3** - Styling, animations, and responsive design
+- **Git & GitHub** - Version control
+
+## Author
+
+**Likhitha Musunuru**
+
+Computer Science | Georgia Institute of Technology
+
+---
+
+Designed and developed by Likhitha Musunuru.
