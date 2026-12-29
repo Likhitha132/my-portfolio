@@ -1,0 +1,27 @@
+.skill-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--blush);
+}
+
+.skill-card img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain; /*contain vs cover: contain will preserve the
+     entire image, while part of the image could disappear when doing full 
+     cover of the space*/
+}
+
+.skill-card p {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dark);
+    text-align: center;
+    margin: 0;
+}

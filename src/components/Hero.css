@@ -1,0 +1,24 @@
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;/*are elements added vertically or horizontally*/
+    justify-content: center; /*vertical alignment on page*/
+    align-items: center; /*horizontal alignment on page */
+    background-color: #f5f2eb;
+    color: #263d30;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-button {
+    background-color: #263d30;
+    color: white;
+    padding: 12px 24px; /*set top and bottom padding*/
+    border: none;
+    border-radius:  8px;
+    cursor: pointer;
+    text-decoration: none;
+}

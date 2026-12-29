@@ -1,0 +1,96 @@
+.projects {
+    padding: 80px 10%;
+    background-color: var(--ivory);
+    color: var(--text-dark);
+}
+
+.projects-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.projects h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.project-counter {
+    font-size: 16px;
+}
+
+.projects-intro {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.projects-carousel {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.projects-carousel .project-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.carousel-arrow {
+    background-color: transparent;
+    border: 1px solid var(--sage);
+    color: var(--text-dark);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    flex-shrink: 0; /*prevents the arrows from becomming squished when the project card takes up more space*/
+}
+
+.carousel-arrow:hover {
+    background-color: var(--sage);
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--rose);
+    padding: 0;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: var(--text-dark);
+}
+
+/* Media query: changes the layout to one columns when the broswer width 
+   is 768 pixels or smaller, so its easier to view on small screens*/
+@media (max-width: 768px) {
+    projects {
+        padding: 60px 5%;
+    }
+
+    .projects-carousel {
+        gap: 8px;
+    }
+
+    .carousel-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .projects h2 {
+        font-size: 32px;
+    }
+}

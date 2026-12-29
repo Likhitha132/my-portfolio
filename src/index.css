@@ -1,0 +1,23 @@
+:root {
+    --sage: #999B84;
+    --ivory: #F4EEED;
+    --blush: #EFD9D1;
+    --rose: #DDB7AB;
+    --text-dark: #3D4035;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--ivory);
+    color: var(--text-dark);
+}
+

@@ -1,0 +1,83 @@
+.experience {
+    padding: 80px 10%;
+    background-color: var(--blush);
+    color: var(--text-dark);
+}
+
+.experience h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.experience-intro {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.experience-timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-left: 35px;
+}
+
+/* Pseudo-element = allows to create/style a part of HTML element using 
+   CSS without having to explicitly write an aditional HTML elements into the JSX 
+   
+   more specifically, the ::before creates the vertical line, without the pseudo-element, 
+   would need to add an extra div section specifically for the line and style it
+   
+   commonly used as ::before and ::after, which create generated elemnts before of after 
+   the content in an element*/
+.experience-timeline::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 20px;
+    bottom: 20px;
+    width: 2px;
+    background-color: var(--sage);
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: -35px;
+    top: 20px;
+    width: 16px;
+    height: 16px;
+    background-color: var(--sage);
+    border: 3px solid var(--blush);
+    border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+    .experience {
+        padding: 60px 5%;
+    }
+
+    .experience h2 {
+        font-size: 32px;
+    }
+
+    .experience-timeline {
+        padding-left: 22px;
+        gap: 24px;
+    }
+
+    .experience-timeline::before {
+        left: 5px;
+    }
+
+    .timeline-marker {
+        left: -22px;
+        width: 12px;
+        height: 12px;
+        border-width: 2px;
+    }
+}

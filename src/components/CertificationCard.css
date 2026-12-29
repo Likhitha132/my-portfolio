@@ -1,0 +1,59 @@
+.certification-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid var(--blush);
+}
+
+.certification-image {
+    width: 80px;
+    height: 80px;
+    background-color: var(--blush);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.certification-image img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.certification-image span {
+    font-size: 32px;
+    color: var(--text-dark);
+}
+
+.certification-content h3 {
+    font-size: 20px;
+    margin-bottom: 8px; 
+}
+
+.certification-content p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.certification-date {
+    color: #626454;
+}
+
+.certification-content a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.certification-content a:hover {
+    text-decoration: underline;
+}
