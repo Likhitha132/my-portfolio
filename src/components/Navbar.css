@@ -39,6 +39,7 @@
 
 .nav-links a:hover {
     color: var(--blue);
+    text-decoration: overline;
 }
 
 .nav-links .nav-contact {

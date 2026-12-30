@@ -1,24 +1,26 @@
 .research-card {
-    background-color: white;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--purple);
     border-radius: 16px;
-    padding: 35px;
+    padding: 32px;
     min-width: 0;
 }
 
 .research-header {
     display: flex;
-    flex-direction: row;
     align-items: center;
     gap: 24px;
-    padding-bottom: 25px;
-    border-bottom: 1px solid var(--blush);
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
 }
 
 .research-logo {
-    width: 85px;
-    height: 85px;
-    background-color: var(--ivory);
+    width: 75px;
+    height: 75px;
+    background-color: var(--surface-secondary);
     border-radius: 12px;
+
     display: flex;
     justify-content: center;
     align-items: center;
@@ -32,8 +34,10 @@
 }
 
 .research-logo span {
-    font-size: 32px;
+    font-family: var(--font-heading);
+    font-size: 30px;
     font-weight: bold;
+    color: var(--lavender);
 }
 
 .research-info {
@@ -42,23 +46,25 @@
 }
 
 .research-info h3 {
-    font-size: 28px;
+    font-size: 25px;
     margin: 0 0 8px;
 }
 
 .research-program {
-    font-size: 18px;
+    font-size: 16px;
+    color: var(--blue);
     margin: 8px 0;
 }
 
 .research-details {
     display: flex;
-    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     gap: 15px;
-    font-size: 14px;
-    color: #626454;
+
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-secondary);
 }
 
 .research-details p {
@@ -66,12 +72,13 @@
 }
 
 .research-content {
-    padding-top: 25px;
+    padding-top: 22px;
 }
 
 .research-category {
-    font-size: 13px;
-    color: #626454;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--purple);
     letter-spacing: 1px;
     text-transform: uppercase;
 }
@@ -82,45 +89,48 @@
 }
 
 .research-description {
-    font-size: 16px;
-    line-height: 1.7;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text-secondary);
 }
 
 .research-content h4 {
-    font-size: 18px;
-    margin: 25px 0 12px;
+    font-size: 17px;
+    margin: 24px 0 12px;
 }
 
 .research-methodology ul {
     padding-left: 20px;
-    line-height: 1.7;
-    font-size: 15px;
+    line-height: 1.8;
+    font-size: 14px;
+    color: var(--text-secondary);
 }
 
 .research-methodology li {
     margin-bottom: 8px;
 }
 
-/*Pseudo element ::marker selects the bullets and styles them*/
 .research-methodology li::marker {
-    color: var(--sage);
+    color: var(--purple);
 }
 
 .research-findings {
-    background-color: var(--ivory);
-    border-left: 4px solid var(--sage);
+    background-color: var(--surface-secondary);
+    border-left: 3px solid var(--purple);
     border-radius: 8px;
-    padding: 20px;
-    margin-top: 25px;
+    padding: 18px;
+    margin-top: 24px;
 }
 
 .research-findings h4 {
+    color: var(--lavender);
     margin: 0 0 10px;
 }
 
 .research-findings p {
-    font-size: 15px;
-    line-height: 1.7;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-secondary);
     margin: 0;
 }
 
@@ -131,46 +141,46 @@
 }
 
 .research-tech-tag {
-    background-color: var(--blush);
-    color: var(--text-dark);
-    padding: 7px 12px;
-    border-radius: 20px;
-    font-size: 13px;
+    background-color: rgba(167, 139, 250, 0.08);
+    border: 1px solid var(--border);
+    color: var(--lavender);
+    padding: 6px 11px;
+    border-radius: 6px;
+    font-size: 12px;
 }
 
 .research-mentor {
-    font-size: 14px;
-    color: #626454;
-    margin-top: 25px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-top: 24px;
 }
 
 .research-links {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-    margin-top: 25px;
+    margin-top: 24px;
     padding-top: 20px;
-    border-top: 1px solid var(--blush);
+    border-top: 1px solid var(--border);
 }
 
 .research-links a {
-    display: inline-block; /*makes elements sit side by side*/
-    background-color: var(--ivory);
-    color: var(--text-dark);
-    padding: 12px 20px;
-    border-radius: 8px;
+    display: inline-block;
+    border: 1px solid var(--purple);
+    color: var(--lavender);
+    padding: 10px 18px;
+    border-radius: 7px;
     font-size: 14px;
-    font-weight: 500;
     text-decoration: none;
 }
 
 .research-links a:hover {
-    background-color: var(--blush);
+    background-color: var(--surface-secondary);
 }
 
 @media (max-width: 768px) {
     .research-card {
-        padding: 24px;
+        padding: 22px;
     }
 
     .research-header {
@@ -184,22 +194,22 @@
     }
 
     .research-info h3 {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     .research-details {
         flex-direction: column;
         align-items: flex-start;
-        gap: 8px;
+        gap: 6px;
     }
 
     .research-logo {
-        width: 65px;
-        height: 65px;
+        width: 60px;
+        height: 60px;
     }
 
     .research-content h3 {
-        font-size: 26px;
+        font-size: 25px;
     }
 
     .research-findings {

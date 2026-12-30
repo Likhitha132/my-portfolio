@@ -24,7 +24,7 @@ function Hero() {
                 </p>
 
                 <div className = "hero-actions">
-                    <a className = "hero-button" href = "#projects">
+                    <a className = "hero-button" href = "#experience">
                         Explore my work <ArrowDown size = {18}/>
                     </a>
 

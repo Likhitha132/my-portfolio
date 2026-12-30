@@ -1,27 +1,44 @@
 .skill-card {
-    background-color: white;
-    border-radius: 12px;
-    padding: 24px 12px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 15px 6px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 12px;
-    border: 1px solid var(--blush);
+    gap: 10px;
+
+    min-height: 105px;
+    min-width: 0;
 }
 
 .skill-card img {
-    width: 48px;
-    height: 48px;
-    object-fit: contain; /*contain vs cover: contain will preserve the
-     entire image, while part of the image could disappear when doing full 
-     cover of the space*/
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
 }
 
 .skill-card p {
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 500;
-    color: var(--text-dark);
+    color: var(--text-secondary);
     text-align: center;
+    overflow-wrap: anywhere;
     margin: 0;
+}
+
+.skill-card img[src*="github-original.svg"] {
+    filter: invert(1);
+}
+
+.skill-card img[src*="pandas-original.svg"] {
+    background-color: #E6EDF3;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.skill-card:hover {
+    border-color: var(--blue);
 }

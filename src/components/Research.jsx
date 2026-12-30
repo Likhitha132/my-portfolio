@@ -8,7 +8,7 @@ const researchData = [
         program: "TRAILS AI Summer Academy",
         date: "Summer 2024",
         location: "College Park, MD",
-        image: "/images/umd logo.png",
+        image: "/images/UMD logo.png",
 
         title: "Project BOX - Explainable AI",
         category: "Machine Learning · Explainable AI · Responsible AI",
@@ -48,11 +48,12 @@ const researchData = [
 function Research() {
     return (
         <section className = "research" id = "research">
-            <h2> Research. </h2>
+            <p className = "section-label"> 06 / Research</p>
+            <h2> Exploring the unknown. </h2>
 
             <p className = "research-intro">
-                Exploring artificial intelligence, machine learning,
-                and their real-world implications.
+                Asking questions, investigating ideas, and exploring
+                the real-world implications of artificial intelligence.
             </p>
 
             <div className = "research-list">

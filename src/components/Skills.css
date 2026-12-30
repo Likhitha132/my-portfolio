@@ -1,52 +1,84 @@
 .skills {
-    padding: 80px 10%;
-    background-color: var(--blush);
-    color: var(--text-dark);
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 65px 6% 90px;
 }
 
 .skills h2 {
-    font-size: 42px;
-    margin-bottom: 15px;
+    margin: 10px 0 15px;
 }
 
 .skills-intro {
-    font-size: 18px;
-    line-height: 1.6;
-    margin-bottom: 40px;
+    font-size: 17px;
+    color: var(--text-secondary);
+    margin-bottom: 35px;
+}
+
+.skills-categories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 35px;
 }
 
 .skills-subheading {
-    font-size: 24px;
-    margin-top: 40px;
-    margin-bottom: 24px;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin: 35px 0 18px;
+}
+
+.skill-category .skills-subheading {
+    margin: 0 0 16px;
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 13px;
 }
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    /* this template automatically determines how many boxes can fit horizontally
-            auto-fit = fits as many columns as the avaiable space allows
-            minmax(120px, 1fr) = each column is at least 120 px and can grow to fill aditional space */
-    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+    gap: 10px;
+}
+
+.technical-concepts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.concept-tag {
+    border: 1px solid var(--border);
+    color: var(--lavender);
+    background-color: var(--surface);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
 }
 
 .certifications-list {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
 }
 
-@media (max-width: 768px) {
-    .skills {
-        padding: 60px 5%;
-    }
-
-    .skills h2 {
-        font-size: 32px;
+@media (max-width: 900px) {
+    .skills-categories {
+        grid-template-columns: 1fr;
+        gap: 25px;
     }
 
     .skills-grid {
-        grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
-        gap: 12px;
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .skills {
+        padding: 55px 5%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
     }
 }

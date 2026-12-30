@@ -1,57 +1,20 @@
+import { Check, CircleDashed, Award } from "lucide-react";
 import "./Education.css";
 
 const completedCourses = [
-    {
-        code: "CS 1332",
-        name: "Data Structures and Algorithms"
-    },
-
-    {
-        code: "CS 1331",
-        name: "Object-Oriented Programming"
-    },
-
-    {
-        code: "CS 1301",
-        name: "Computing in Python"
-    },
-
-    {
-        code: "MATH 1554",
-        name: "Linear Algebra"
-    },
-
-    {
-        code: "MATH 2550",
-        name: "Multivariable Calculus"
-    },
-
-    {
-        code: "CS 3001",
-        name: "Computing and Society - Ethics"
-    }
+    "Data Structures and Algorithms",
+    "Object-Oriented Programming",
+    "Computing in Python",
+    "Linear Algebra",
+    "Multivariable Calculus",
+    "Computing and Society - Ethics"
 ];
 
 const upcomingCourses = [
-    {
-        code: "CS 2110",
-        name: "Computer Organization and Programming"
-    },
-
-    {
-        code: "CS 2340",
-        name: "Objects and Design"
-    },
-
-    {
-        code: "CS 2071",
-        name: "Startup Lab"
-    },
-
-    {
-        code: "CEE 3770",
-        name: "Statistics and Applications"
-    }
+    "Computer Organization and Programming",
+    "Objects and Design",
+    "Startup Lab",
+    "Statistics and Applications"
 ];
 
 const organizations = [
@@ -61,10 +24,12 @@ const organizations = [
     "Girls Who Code"
 ];
 
-function Education() {
+function Education () {
     return (
         <section className = "education" id = "education">
-            <h2> Education. </h2>
+            <p className = "section-label"> 05 / Education </p>
+
+            <h2> Always learning. </h2>
 
             <div className = "education-card">
                 <div className = "education-header">
@@ -74,31 +39,43 @@ function Education() {
 
                     <div className = "university-info">
                         <h3> Georgia Institute of Technology </h3>
-                        <p className = "degree"> Bachelor of Science in Computer Science </p>
+
+                        <p className = "degree">
+                            Bachelor of Science in Computer Science
+                        </p>
+
                         <div className = "location-graduation">
                             <p> Atlanta, Georgia </p>
-                            <p> Expected Graduation: May, 2029 </p>
-                        </div> 
+                            <p> Expected Graduation: 2029 </p>
+                        </div>
                     </div>
                 </div>
 
                 <div className = "academic-highlights">
                     <div className = "academic-highlight">
                         <p> GPA </p>
-                        <h3> 4.0 / 4.0 </h3>
+
+                        <h3>
+                            4.0 <span className = "gpa-scale"> / 4.0 </span>
+                        </h3>
                     </div>
 
                     <div className = "academic-highlight">
                         <p> Academic Achievement </p>
-                        <h3> Faculty Honors </h3>
+
+                        <h3 className = "academic-honor">
+                            <Award size = {22}/>
+                            Faculty Honors
+                        </h3>
                     </div>
                 </div>
 
                 <div className = "education-threads">
-                    <h4> Computer Science Threads </h4>
+                    <h4> CS Threads: </h4>
 
                     <div className = "thread-list">
                         <span> Artificial Intelligence </span>
+                        <span className = "thread-separator"> · </span>
                         <span> Information Internetworks </span>
                     </div>
                 </div>
@@ -106,39 +83,61 @@ function Education() {
                 <div className = "education-coursework">
                     <h4> Relevant Coursework </h4>
 
-                    <p className = "course-status"> Completed </p>
+                    <div className = "coursework-layout">
+                        <div className = "completed-coursework">
+                            <div className = "coursework-heading">
+                                <h5> Completed </h5>
 
-                    <div className = "course-list">
-                        {completedCourses.map((course) => (
-                            <div className = "course-card" key = {course.code}>
-                                <span className = "course-code"> {course.code} </span>
-                                <span className = "course-name"> {course.name} </span>
+                                <span className = "course-count">
+                                    {String(completedCourses.length).padStart(2, "0")}
+                                </span>
                             </div>
-                        ))}
-                    </div>
 
-                    <p className = "course-status"> Upcoming - Spring 2027 </p>
+                            <ul className = "completed-course-list">
+                                {completedCourses.map((course) => (
+                                    <li key = {course}>
+                                        <Check size = {17}/>
+                                        <span> {course} </span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
 
-                    <div className = "course-list">
-                        {upcomingCourses.map((course) => (
-                            <div className = "course-card upcoming" key = {course.code}>
-                                <span className = "course-code"> {course.code} </span>
-                                <span className = "course-name"> {course.name} </span>
+                        <div className = "upcoming-coursework">
+                            <div className = "coursework-heading">
+                                <h5> Upcoming </h5>
+
+                                <span className = "course-count">
+                                    {String(upcomingCourses.length).padStart(2, "0")}
+                                </span>
                             </div>
-                        ))}
+
+                            <p className = "course-semester">
+                                Spring 2027
+                            </p>
+
+                            <ul className = "upcoming-course-list">
+                                {upcomingCourses.map((course) => (
+                                    <li key = {course}>
+                                        <CircleDashed size = {16}/>
+                                        <span> {course} </span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
                     </div>
                 </div>
 
                 <div className = "education-organizations">
                     <h4> University Involvement </h4>
 
-                    <div className = "organization-list">
+                    <ul className = "organization-list">
                         {organizations.map((organization) => (
-                            <div className = "organization-card" key = {organization}>
+                            <li key = {organization}>
                                 {organization}
-                            </div>
+                            </li>
                         ))}
-                    </div>
+                    </ul>
                 </div>
             </div>
         </section>

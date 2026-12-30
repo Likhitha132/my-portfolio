@@ -1,33 +1,29 @@
 .research {
-    padding: 80px 10%;
-    background-color: var(--blush);
-    color: var(--text-dark);
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 85px 6% 110px;
 }
 
 .research h2 {
-    font-size: 42px;
-    margin-bottom: 15px;
+    margin: 10px 0 15px;
 }
 
 .research-intro {
-    font-size: 18px;
-    line-height: 1.6;
-    margin-bottom: 40px;
+    font-size: 17px;
+    color: var(--text-secondary);
+    max-width: 650px;
+    margin-bottom: 35px;
 }
 
 .research-list {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 28px;
 }
 
 @media (max-width: 768px) {
     .research {
         padding: 60px 5%;
-    }
-
-    .research h2 {
-        font-size: 32px;
     }
 
     .research-list {
